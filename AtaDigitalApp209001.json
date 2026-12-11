@@ -21,28 +21,5 @@
     "nama_guru": "Dany Rosepta",
     "nip_guru": "12345",
     "tanggal_pesanan": "2026-11-13"
-  },
-  {
-    "tahun_pelajaran": "2026/2027",
-    "email": "sekolah2@gmail.com",
-    "alamat": "Alamat sekolah kedua",
-    "no_hp": "081234567890",
-    "username_pesanan": "septa2",
-    "akreditasi": "A",
-    "nomor_pesanan": "ATD202611002",
-    "npsn": "20326402",
-    "desa": "Banjarharjo",
-    "kecamatan": "Banjarharjo",
-    "kota": "Kota Tegal",
-    "provinsi": "Jawa Tengah",
-    "nama_sekolah": "SMP Sekolah Kedua",
-    "daftar_aplikasi_klaim": "Aplikasi Perpustakaan",
-    "keterangan": "Registrasi dan klaim aplikasi Ata Digital.",
-    "no_hp_kepala": "081234567890",
-    "nama_kepala": "Nama Kepala Sekolah",
-    "nip_kepala": "-",
-    "nama_guru": "Nama Guru",
-    "nip_guru": "12345",
-    "tanggal_pesanan": "2026-12-11"
   }
 ]
